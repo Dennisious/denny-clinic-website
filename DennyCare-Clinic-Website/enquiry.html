@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DennyCare Clinic - Enquiry</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Book an appointment or send an enquiry to DennyCare Clinic. Fast response healthcare support in Pretoria.">
+    <meta name="keywords" content="clinic enquiry, doctor appointment Pretoria, DennyCare booking, healthcare contact">
+    <meta name="author" content="Dennisious Moima">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="images/logo.png" alt="DennyCare Clinic Logo" width="80">
+    <h1>DennyCare Clinic</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO INTRO -->
+<section class="form-intro">
+    <h2>Book an Appointment / Send Enquiry</h2>
+    <p>
+        We respond within 24 hours. Please fill in your details carefully so we can assist you properly.
+    </p>
+</section>
+
+<!-- FORM SECTION -->
+<section class="enquiry">
+
+    <form id="enquiryForm">
+
+        <!-- Name -->
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="e.g. John Doe">
+
+        <small class="error" id="nameError"></small>
+
+        <!-- Email -->
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="e.g. john@email.com">
+
+        <small class="error" id="emailError"></small>
+
+        <!-- Phone -->
+        <label>Phone Number</label>
+        <input type="text" id="phone" placeholder="e.g. 0812345678">
+
+        <small class="error" id="phoneError"></small>
+
+        <!-- Service -->
+        <label>Service Required</label>
+
+<select id="service">
+    <option value="">Select a service</option>
+    <option value="350">General Consultation</option>
+    <option value="500">Chronic Disease Management</option>
+    <option value="250">Vaccination</option>
+    <option value="450">Emergency Advice</option>
+</select>
+
+<small class="error" id="serviceError"></small>
+
+<!-- COST ESTIMATOR -->
+<div class="cost-estimator">
+
+    <h3>Estimated Service Cost</h3>
+
+    <p id="estimatedCost">
+        Select a service to view the estimated cost.
+    </p>
+
+</div>
+
+        <!-- Message -->
+        <label>Describe Your Condition / Request</label>
+        <textarea id="message" rows="5" placeholder="Tell us how we can help you..."></textarea>
+
+        <small class="error" id="messageError"></small>
+
+        <!-- BUTTON -->
+        <button type="submit">Submit Enquiry</button>
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successMessage"></div>
+
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 DennyCare Clinic. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
